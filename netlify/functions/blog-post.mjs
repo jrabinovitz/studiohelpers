@@ -265,7 +265,9 @@ function notFoundPage() {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Article Not Found — Drafting Helpers</title>
     <meta name="robots" content="noindex">
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/styles.css">
     ${articleCSS()}
 </head>
@@ -375,7 +377,9 @@ export const handler = async (event) => {
     <meta property="og:site_name" content="Drafting Helpers">
     ${a.image_url ? `<meta property="og:image" content="${esc(a.image_url)}">` : ""}
 
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/styles.css">
     <script src="/assets/analytics.js"></script>
     ${articleCSS()}

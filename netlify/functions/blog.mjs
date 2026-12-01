@@ -275,7 +275,9 @@ export const handler = async (event) => {
     <meta property="og:type" content="website">
     <meta property="og:url" content="${SITE}/blog">
     <meta property="og:site_name" content="Drafting Helpers">
+    <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <link rel="stylesheet" href="/assets/styles.css">
     <script src="/assets/analytics.js"></script>
     ${blogCSS()}
