@@ -147,8 +147,8 @@ function blogCSS() {
     color: #64748b;
   }
   .article-card-category {
-    background: #eff6ff;
-    color: #2563eb;
+    background: #fff7ed;
+    color: #ff6900;
     padding: 0.2rem 0.6rem;
     border-radius: 999px;
     font-weight: 600;
@@ -166,7 +166,7 @@ function blogCSS() {
     color: #1e293b;
     text-decoration: none;
   }
-  .article-card-body h2 a:hover { color: #2563eb; }
+  .article-card-body h2 a:hover { color: #ff6900; }
 
   .article-card-subtitle {
     color: #64748b;
@@ -253,7 +253,7 @@ export const handler = async (event) => {
             ${a.subtitle ? `<p class="article-card-subtitle">${esc(a.subtitle)}</p>` : ""}
             <div class="article-card-footer">
               <span>${formatDate(a.published_at)}</span>
-              <a href="/blog/${esc(a.slug)}" style="color:#2563eb;text-decoration:none;font-weight:600;">Read more &rarr;</a>
+              <a href="/blog/${esc(a.slug)}" style="color:#ff6900;text-decoration:none;font-weight:600;">Read more &rarr;</a>
             </div>
           </div>
         </article>`
